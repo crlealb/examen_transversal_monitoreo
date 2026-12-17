@@ -55,7 +55,7 @@ Se diseñó una arquitectura de observabilidad híbrida desplegada sobre una ins
 [app.py + load_generator.py]
        │
        ├──► /metrics (HTTP :5000) ──► [Prometheus :9090] ◄──┐
-       │                                                    ├──► [Grafana :3000] (3 Dashboards + GIFs)
+       │                                                    ├──► [Grafana :3000] (Dashboards)
        └──► transactions.log (JSON) ──► [CloudWatch Agent] ─┤
                                               │             │
                                               ▼             │
